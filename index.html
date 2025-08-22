@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calendly Navbar</title>
+  <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+ <!-- Top bar -->
+<div class="topbar">
+  <ul class="top-menu">
+    <li class="dropdown-wrapper">
+      <button class="trigger">
+        <i class="fa-solid fa-globe"></i> English <span class="caret"></span>
+      </button>
+      <div class="dropdown">
+        <a href="#">English</a>
+        <a href="#">Español</a>
+        <a href="#">Français</a>
+        <a href="#">Deutsch</a>
+      </div>
+    </li>
+  </ul>
+  <span class="sales">Talk to sales</span>
+</div>
+
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <!-- Left (Logo) -->
+    <div class="navbar-left">
+      <img src="https://marketing-assets.calendly.com/media/logo.svg" alt="Calendly Logo" class="logo">
+    </div>
+
+    <!-- Center (Menu with dropdowns) -->
+    <ul class="menu">
+  <li>
+    <button class="trigger">
+      Product <span class="caret"></span>
+    </button>
+    <div class="dropdown">
+      <a href="#">
+        <div class="content">
+          <strong><span class="icon"><span><i class="fa-solid fa-link"></i></span></span>  Scheduling</strong>
+          <p>Simplified booking</p>
+          <strong><span class="icon"><span><i class="fa-solid fa-link"></i></span></span>  Product Overview</strong>
+          <p>Why  Choose Calendly</p>
+        </div>
+      </a>
+      <a href="#">
+        <span class="icon"></span>
+        <div class="content">
+          <strong>Integrations</strong>
+          <p>Connect with your favorite tools.</p>
+        </div>
+      </a>
+      <a href="#">
+        <span class="icon"></span>
+        <div class="content">
+          <strong>Analytics</strong>
+          <p>Track meetings and insights easily.</p>
+        </div>
+      </a>
+    </div>
+  </li>
+
+  <li>
+    <button class="trigger">Solutions <span class="caret"></span></button>
+    <div class="dropdown">
+      <a href="#">Recruiting</a>
+      <a href="#">Sales</a>
+      <a href="#">Education</a>
+    </div>
+  </li>
+
+  <li>
+    <button class="trigger">Resources <span class="caret"></span></button>
+    <div class="dropdown">
+      <a href="#">Recruiting</a>
+      <a href="#">Sales</a>
+      <a href="#">Education</a>
+    </div>
+  </li>
+
+  <li><a href="#">Pricing</a></li>
+</ul>
+
+    <!-- Right (Buttons) -->
+    <div class="navbar-right">
+      <a href="#" class="login">Log In</a>
+      <a href="#" class="btn">Get started</a>
+    </div>
+  </nav>
+   <section class="hero">
+    <div class="hero-content">
+      <h1>Book meetings that work for you</h1>
+      <p>
+        Automate scheduling to solve any meeting scenario, improve meeting prep 
+        and follow-up, route calls to experts, connect all the tools you need, 
+        and stay secure.
+      </p>
+      <div class="hero-buttons">
+        <a href="#" class="btn primary">Sign up for free</a>
+        <a href="#" class="btn secondary">Get a demo</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <!-- Card 1 -->
+    <div class="card">
+      <h2>Schedule Meetings</h2>
+      <div class="card-content">
+        <div class="item">
+          <h3>Customer call</h3>
+          <p>15 min, Round robin</p>
+        </div>
+        <div class="item">
+          <h3>Manager interview</h3>
+          <p>45 min, One-on-one</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+      <h2>Integrate Tools</h2>
+      <div class="card-content icons">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" alt="Zoom">
+        <img src="https://cdn-icons-png.flaticon.com/512/2702/2702602.png" alt="Google">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732221.png" alt="Microsoft">
+        <img src="https://cdn-icons-png.flaticon.com/512/873/873120.png" alt="Zapier">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968383.png" alt="Stripe">
+        <img src="https://cdn-icons-png.flaticon.com/512/196/196566.png" alt="PayPal">
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+      <h2>Route Tasks</h2>
+      <div class="card-content">
+        <div class="dropdown">
+          <p>Choose routing object</p>
+          <ul>
+            <li>Lead Owner</li>
+            <li class="active">Account Owner ✓</li>
+            <li>Contact Owner</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card">
+      <h2>Secure Growth</h2>
+      <div class="card-content">
+        <h3 class="admin">👑 Admin management</h3>
+        <ul class="toggles">
+          <li><span class="toggle on"></span> SCIM Provisioning</li>
+          <li><span class="toggle on"></span> Single Sign-On</li>
+          <li><span class="toggle on"></span> Domain control</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
